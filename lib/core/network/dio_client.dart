@@ -23,7 +23,7 @@ class DioClient {
     return dio;
   }
 
-  new api practice
+
   static Dio get(){
     final dio = Dio(
       BaseOptions(
@@ -75,4 +75,5 @@ class DioClient {
       dio.interceptors.add(LogInterceptor(responseBody: true, requestBody: true));
     }
   }
+
 }
