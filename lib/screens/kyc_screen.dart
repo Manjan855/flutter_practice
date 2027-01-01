@@ -55,27 +55,27 @@ class KycScreen extends StatelessWidget {
   }
 }
 
-class _DetailTile extends StatelessWidget {
-  const _DetailTile({
-    required this.icon,
-    required this.label,
-    required this.value,
-  });
+// class _DetailTile extends StatelessWidget {
+//   const _DetailTile({
+//     required this.icon,
+//     required this.label,
+//     required this.value,
+//   });
 
-  final IconData icon;
-  final String label;
-  final String value;
+//   final IconData icon;
+//   final String label;
+//   final String value;
 
-  @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    return Card(
-      margin: const EdgeInsets.only(bottom: 12),
-      child: ListTile(
-        leading: Icon(icon),
-        title: Text(label, style: theme.textTheme.bodySmall),
-        subtitle: Text(value.isEmpty ? '—' : value),
-      ),
-    );
-  }
-}
+//   @override
+//   Widget build(BuildContext context) {
+//     final theme = Theme.of(context);
+//     return Card(
+//       margin: const EdgeInsets.only(bottom: 12),
+//       child: ListTile(
+//         leading: Icon(icon),
+//         title: Text(label, style: theme.textTheme.bodySmall),
+//         subtitle: Text(value.isEmpty ? '—' : value),
+//       ),
+//     );
+//   }
+//}
